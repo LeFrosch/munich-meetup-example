@@ -1,5 +1,13 @@
-message Message {
-  optional string name = 1;
-  optional string body = 2;
+syntax = "proto3";
+
+message SpaceMission {
+  string ship_name = 1;
+  string destination = 2;
+  repeated string crew_members = 3;
+  Payload payload = 4;
 }
 
+message Payload {
+  string name = 1;
+  double weight_kg = 2;
+}
